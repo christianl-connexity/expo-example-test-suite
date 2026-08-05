@@ -1,0 +1,12 @@
+appId: com.connexity.expoexampletestsuite
+name: 'Smoke: app launches to the login screen'
+tags:
+  - smoke
+---
+- launchApp
+- assertVisible:
+    id: username-input
+- assertVisible:
+    id: password-input
+- assertVisible:
+    id: login-button

@@ -1,0 +1,24 @@
+appId: com.connexity.expoexampletestsuite
+name: 'Login: valid credentials reach Home, then log out'
+tags:
+  - login
+---
+- launchApp
+- tapOn:
+    id: username-input
+- inputText: admin
+- tapOn:
+    id: password-input
+- inputText: password123
+- tapOn:
+    id: login-button
+- assertVisible: 'Welcome!'
+- tapOn:
+    id: explore-tab
+- assertVisible: 'This app includes example code to help you get started.'
+- tapOn:
+    id: home-tab
+- tapOn:
+    id: logout-button
+- assertVisible:
+    id: login-button
